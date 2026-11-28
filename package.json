@@ -2,6 +2,7 @@
   "name": "brilha-",
   "version": "0.1.0",
   "private": true,
+  "homepage": "https://elninosantz.github.io/Brilha-",
   "dependencies": {
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
