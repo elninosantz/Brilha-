@@ -1,15 +1,21 @@
 import React from 'react';
 import './Contact.css';
 
+const WHATSAPP_NUMBER = '5521975082473';
+const WHATSAPP_MESSAGE = encodeURIComponent(
+  'Olá! Gostaria de agendar uma limpeza com a Brilhaê.'
+);
+
 export default function Contact() {
   return (
     <section id="contato" className="contact">
       <div className="contact__container">
         <div className="contact__header">
           <span className="contact__label">Agende</span>
-          <h2 className="contact__title">Como Agendar</h2>
+          <h2 className="contact__title">Como Agendar sua Limpeza?</h2>
           <p className="contact__subtitle">
-            Entre em contato para agendar seu atendimento personalizado.
+            Para agendar ou pedir um orçamento rápido, envie uma mensagem com
+            estas informações:
           </p>
         </div>
 
@@ -18,32 +24,53 @@ export default function Contact() {
             <div className="contact__step">
               <div className="contact__step-number">1</div>
               <div>
-                <h3>Entre em contato</h3>
-                <p>Envie uma mensagem pelo WhatsApp ou Instagram.</p>
+                <h3>Informações pessoais</h3>
+                <p>Nome, CPF e telefone para contato.</p>
               </div>
             </div>
             <div className="contact__step">
               <div className="contact__step-number">2</div>
               <div>
-                <h3>Escolha o pacote</h3>
-                <p>Defina o pacote de horas ideal para a sua necessidade.</p>
+                <h3>Tamanho do imóvel</h3>
+                <p>Quantidade de quartos, banheiros e áreas.</p>
               </div>
             </div>
             <div className="contact__step">
               <div className="contact__step-number">3</div>
               <div>
-                <h3>Agende a data</h3>
-                <p>Combinamos o melhor dia e horário para o atendimento.</p>
+                <h3>Pacote de horas</h3>
+                <p>Escolha entre 4h, 6h ou 8h, ou diga o que precisa priorizar.</p>
+              </div>
+            </div>
+            <div className="contact__step">
+              <div className="contact__step-number">4</div>
+              <div>
+                <h3>Preferência de horário</h3>
+                <p>Dias e horários da semana da sua preferência.</p>
+              </div>
+            </div>
+            <div className="contact__step">
+              <div className="contact__step-number">5</div>
+              <div>
+                <h3>Bairro</h3>
+                <p>Informe o bairro para verificarmos a zona de atendimento.</p>
+              </div>
+            </div>
+            <div className="contact__step">
+              <div className="contact__step-number">6</div>
+              <div>
+                <h3>Cuidados especiais</h3>
+                <p>Se há animais de estimação ou cuidado especial com superfícies.</p>
               </div>
             </div>
           </div>
 
           <div className="contact__cta-area">
             <p className="contact__cta-text">
-              Pronta para ter um lar que brilha?
+              Fale diretamente comigo pelo WhatsApp
             </p>
             <a
-              href="https://wa.me/5522999999999"
+              href={`https://wa.me/${WHATSAPP_NUMBER}?text=${WHATSAPP_MESSAGE}`}
               target="_blank"
               rel="noopener noreferrer"
               className="contact__whatsapp-btn"
