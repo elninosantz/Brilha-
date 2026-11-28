@@ -1,0 +1,60 @@
+.footer {
+  padding: 3rem 0 2rem;
+  background: var(--text-primary);
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.footer__container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+  text-align: center;
+}
+
+.footer__logo {
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--accent-gold);
+  letter-spacing: 3px;
+  margin-bottom: 0.5rem;
+}
+
+.footer__brand p {
+  font-size: 0.85rem;
+  font-weight: 300;
+  font-style: italic;
+  margin-bottom: 1.5rem;
+}
+
+.footer__links {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+}
+
+.footer__links a {
+  font-size: 0.8rem;
+  font-weight: 400;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.5);
+  transition: color 0.3s;
+}
+
+.footer__links a:hover {
+  color: var(--accent-gold);
+}
+
+.footer__copy {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-top: 1.5rem;
+}
+
+.footer__copy p {
+  font-size: 0.8rem;
+  font-weight: 300;
+  margin-bottom: 0.3rem;
+}

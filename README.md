@@ -1,20 +1,31 @@
-# Brilha
+# Brilhaê
 
-Landing page de portfólio pessoal com design elegante e minimalista.
+Landing page da Brilhaê - Faxina com atendimento personalizado em Rio das Ostras. Por Larissa Santana.
 
 ## Sobre
 
-Este projeto contém uma landing page responsiva, criada para apresentar um portfólio pessoal de forma moderna e sofisticada.
+Landing page responsiva com design elegante e minimalista, construída em React.
 
 ## Tecnologias
 
-- HTML5
-- CSS3
-- JavaScript
+- React 19
+- CSS3 (custom properties, grid, flexbox)
+- Google Fonts (Cormorant Garamond + Montserrat)
 
 ## Como usar
 
-Abra o arquivo `index.html` no navegador ou acesse via GitHub Pages.
+```bash
+npm install
+npm start
+```
+
+Acesse `http://localhost:3000` no navegador.
+
+## Build
+
+```bash
+npm run build
+```
 
 ## Licença
 
