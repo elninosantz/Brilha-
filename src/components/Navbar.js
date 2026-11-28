@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import './Navbar.css';
 
-export default function Navbar() {
+export default function Navbar({ showLogo }) {
   const [scrolled, setScrolled] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
 
@@ -16,7 +16,9 @@ export default function Navbar() {
   return (
     <nav className={`navbar ${scrolled ? 'navbar--scrolled' : ''}`}>
       <div className="navbar__container">
-        <a href="#hero" className="navbar__logo">BRILHAÊ</a>
+        <a href="#hero" className={`navbar__logo ${showLogo ? 'navbar__logo--visible' : ''}`}>
+          BRILHAÊ
+        </a>
         <button
           className={`navbar__toggle ${menuOpen ? 'navbar__toggle--open' : ''}`}
           onClick={() => setMenuOpen(!menuOpen)}
