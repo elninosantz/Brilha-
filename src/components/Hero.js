@@ -16,12 +16,12 @@ export default function Hero({ titleRef }) {
             Faxina com atendimento personalizado em Rio das Ostras.
           </p>
         </div>
+        <a href="#sobre" className="hero__scroll" aria-label="Rolar para baixo">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
+            <path d="M12 5v14M5 12l7 7 7-7" />
+          </svg>
+        </a>
       </div>
-      <a href="#sobre" className="hero__scroll" aria-label="Rolar para baixo">
-        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
-          <path d="M12 5v14M5 12l7 7 7-7" />
-        </svg>
-      </a>
     </section>
   );
 }
