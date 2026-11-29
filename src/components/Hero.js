@@ -1,5 +1,5 @@
 import React from 'react';
-import florImg from '../assets/images/flor-new.png';
+import florImg from '../assets/images/flor-v3.png';
 import './Hero.css';
 
 export default function Hero({ titleRef }) {
