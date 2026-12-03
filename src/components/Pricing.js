@@ -74,6 +74,22 @@ export default function Pricing() {
               áreas altas/de difícil acesso.
             </p>
           </div>
+
+          <div className="pricing__info-block pricing__info-block--rules">
+            <h3>Cancelamento e Reagendamento</h3>
+            <ul>
+              <li>
+                <strong>Cancelamento:</strong> Pedimos que sejam avisados com pelo
+                menos 12h de antecedência; avisos com menos de 12h estão sujeitos à
+                taxa de R$50,00 referente à reserva do dia e horário.
+              </li>
+              <li>
+                <strong>Reagendamento:</strong> Depende da disponibilidade da agenda.
+                Quanto antes você avisar, mais fácil será encaixar um novo dia e
+                horário.
+              </li>
+            </ul>
+          </div>
         </div>
       </div>
     </section>
