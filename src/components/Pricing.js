@@ -52,6 +52,9 @@ export default function Pricing() {
                 <strong>Hora extra:</strong> Adicional de R$20,00/hora sem poder
                 ultrapassar o horário limite das 18h.
               </li>
+              <li>
+                <strong>Sábado, Domingo e Feriado:</strong> Adicional de R$50,00.
+              </li>
             </ul>
           </div>
 

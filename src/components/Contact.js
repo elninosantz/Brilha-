@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import './Contact.css';
 
-const WHATSAPP_NUMBER = '5521975082473';
+const WHATSAPP_NUMBER = '5521975795671';
 
 export default function Contact() {
   const [modalOpen, setModalOpen] = useState(false);
